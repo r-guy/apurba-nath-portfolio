@@ -12,7 +12,7 @@ const Footer = () => {
           <div className="mb-6 md:mb-0">
             <h2 className="text-2xl font-bold font-heading gradient-text mb-2">Apurba Nath</h2>
             <p className="text-gray-400 max-w-md">
-              Building exceptional digital experiences with modern mobile and web technologies.
+              Building exceptional digital experiences with modern AI and datatechnologies.
             </p>
           </div>
           
