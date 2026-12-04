@@ -3,7 +3,7 @@ import { Phone, Mail, MapPin } from 'lucide-react';
 
 const ContactSection = () => {
   return (
-    <section id="contact" className="py-20 bg-secondary/50 dark:bg-gray-900">
+    <section id="contact" className="py-10 bg-secondary/50 dark:bg-gray-900">
       <div className="section-container">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold font-heading mb-2">Get In Touch</h2>
