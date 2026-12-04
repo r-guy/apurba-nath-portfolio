@@ -54,7 +54,6 @@ const AboutSection = () => {
                 <h4 className="font-medium">Bachelor of Technology, Computer Science and Engineering</h4>
                 <p className="text-muted-foreground">Indian Institute of Information Technology, Kalyani</p>
                 <p className="text-sm text-muted-foreground">Nov 2020 - May 2024</p>
-                <p className="text-sm text-muted-foreground">Nov 2020 - May 2024 · CGPA: 8.7/10</p>
               </div>
 
               <div>

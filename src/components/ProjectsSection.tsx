@@ -50,11 +50,11 @@ const ProjectsSection = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 place-items-center gap-8">
           {projects.map((project, index) => (
             <Card 
               key={index} 
-              className="card-hover h-full flex flex-col animate-scale-in" 
+              className="card-hover h-full w-full max-w-2xl flex flex-col animate-scale-in"
               style={{ animationDelay: `${index * 0.1}s` }}
             >
               <CardContent className="p-6 flex-grow">
