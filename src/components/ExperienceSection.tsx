@@ -11,40 +11,33 @@ import {
 
 const experiences = [
   {
-    title: "Software Developer Engineer (Frontend)",
+    title: "Software Development Engineer – GenAI & Backend Systems",
+    company: "Inkpen Labs Pvt. Ltd.",
+    location: "Bengaluru, Karnataka",
+    period: "Aug 2025 - Present",
+    skills: ["Python", "FastAPI", "LangGraph", "RAG", "Vector DBs", "AWS"],
+    achievements: [
+      "Led a team of 3 engineers building RAG workflows with LangGraph, vector databases, LangSmith, semantic caching, and model routing, supported by RBAC, rate limiting, guardrails, and human-in-the-loop review.",
+      "Built stateful, multi-step LangGraph agents with shared state, conditional routing, and tool/function calling to automate complex tasks.",
+      "Implemented embedding generation and vector search for semantic retrieval, relevant-context selection, and grounded responses.",
+      "Developed Python and FastAPI services exposing AI capabilities through REST APIs and coordinating model and retrieval workflows.",
+      "Designed a multi-stage automation platform for audio, video, LRC, and caption generation.",
+      "Deployed and operated AWS workloads across EC2, ECS, S3, ECR, Route 53, Secrets Manager, CodePipeline, and CodeBuild; added CloudWatch observability and ECS auto-scaling.",
+      "Owned product engineering from first release, helping scale a consumer product to 5M+ downloads and a 4.8-star Google Play rating."
+    ]
+  },
+  {
+    title: "Software Development Engineer",
     company: "Superbolt Technologies Pvt. Ltd.",
-    location: "Indiranagar, Bengaluru, Karnataka",
-    period: "28 Dec 2023 - Present",
-    skills: ["React", "Flutter", "Firebase", "Figma", "Unity"],
+    location: "Bengaluru, Karnataka",
+    period: "Dec 2023 - Jul 2025",
+    skills: ["Python", "FastAPI", "AWS", "Agentic AI", "PostgreSQL"],
     achievements: [
-      "Elevated App Rating from 3.0 to 4.3, Revamped user experience and resolved key pain points, skyrocketing app ratings from 3.0 to 4.3 on Google Play Store, ahead of year's median.",
-      "Mission Shark Tank: Spearheaded pivotal product enhancements and strategic feature rollouts that directly contributed to our company's selection and national exposure on Shark Tank Season 4.",
-      "Boosted website's performance by 45%, Leveraged CDN implementation and optimized code modularity through OOP, resulting in a 45% decrease in render.",
-      "Developed intuitive onboarding experience, Optimized performance and enhanced first-time user experience, contributing to a 50% growth in daily web active users.",
-      "Streamlined deployment workflow, Strategically planned 40+ major code revisions and continuously monitored app's performance, seamlessly prompting app updates.",
-      "Enabled user feedback, Integrated user feedback forms at app's important pain points to gather valuable insights and systematically improve the user experience leading to 43% increased feedback, complemented by new Analytics to track user's behavior."
-    ]
-  },
-  {
-    title: "Flutter Intern",
-    company: "Ricoz",
-    location: "Remote",
-    period: "Sept 2023 - Nov 2023",
-    skills: ["Flutter", "Firebase"],
-    achievements: [
-      "Implemented core features like live chat, authentication, UI development enhancing functionality and usability.",
-      "Integrated Firebase cloud functions, Firestore storage with Flutter."
-    ]
-  },
-  {
-    title: "Development of Institute website",
-    company: "IIIT Kalyani",
-    location: "Nadia, WB",
-    period: "Jun 2023 - Sept 2023",
-    skills: ["React", "JavaScript", "CSS"],
-    achievements: [
-      "Worked as a frontend developer in the core team with 5+ members, created a beta of IIIT Kalyani's website.",
-      "Created responsive UI pages for IIIT website with pages, emphasizing maintainability and code reusability using OOP. The system is now utilized as beta website for the college."
+      "Built Python and FastAPI backend workflows integrating LLMs, application services, and multi-step task automation.",
+      "Implemented agentic orchestration with LLM reasoning, tool/function calling, context management, and conditional execution.",
+      "Developed RAG pipelines combining document processing, embeddings, semantic search, and vector database retrieval.",
+      "Improved application performance by 43% through CDN integration and modular code optimization, achieving 1.7× faster loading and 31% fewer crashes.",
+      "Delivered product enhancements and feature rollouts supporting the company's selection for Shark Tank Season 4."
     ]
   }
 ];

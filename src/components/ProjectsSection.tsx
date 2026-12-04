@@ -7,24 +7,10 @@ import { Github, ExternalLink } from 'lucide-react';
 
 const projects = [
   {
-    title: "Batua",
-    description: "A Flutter and Dart based application that allows users to effortlessly create or import wallets across networks and transition between wallet and webviews for seamless navigation.",
-    tags: ["Dart", "Flutter", "Node.js", "MongoDB", "Alchemy"],
-    github: "https://github.com/apurba-nath-cpu/batua",
-    demo: null
-  },
-  {
-    title: "navigatiox",
-    description: "A Flutter package that provides a collection of custom page transition animations to enhance the navigation experience in your Flutter applications with 7+ animations with intense customization.",
-    tags: ["Flutter", "Dart", "Animation"],
-    github: "https://github.com/apurba-nath-cpu/navigatiox",
-    demo: "https://pub.dev"
-  },
-  {
-    title: "Readme",
-    description: "A Flutter application to share poems, stories, articles, essays, etc. under 5 different categories, a social media app for literature with Firebase for authentication, storage, connect, post in the platform.",
-    tags: ["Dart", "Flutter", "Firebase"],
-    github: "https://github.com/apurba-nath-cpu/Readme",
+    title: "Yatra AI – Multi-Agent Travel Planner",
+    description: "An AI travel-planning application in development that coordinates specialized agents to create structured, personalized itineraries. LangGraph manages agent state, task handoffs, and multi-step planning, with Groq inference, FastAPI services, and PostgreSQL for persistent data and planning state.",
+    tags: ["Groq", "LangGraph", "PostgreSQL", "FastAPI", "Multi-Agent AI"],
+    github: null,
     demo: null
   }
 ];

@@ -1,40 +1,34 @@
 
 import { useEffect, useRef } from 'react';
 import { 
-  Code2, Database, Globe, Layout, Palette, Terminal, 
-  Figma, BookOpen, Wrench, Layers, GitBranch
+  Code2, Database, Layout, Wrench, Layers
 } from 'lucide-react';
 
 const skillCategories = [
   {
-    title: "Frontend Development",
-    icon: <Layout className="h-6 w-6" />,
-    skills: ["React", "CSS", "Tailwind CSS", "Flutter"]
+    title: "GenAI & LLMs",
+    icon: <Layers className="h-6 w-6" />,
+    skills: ["LLM Applications", "PyTorch", "Prompt Engineering", "RAG", "Embeddings", "Semantic Search", "Vector Databases", "Hybrid Retrieval", "Reranking", "Tool/Function Calling"]
   },
   {
-    title: "Backend Development",
-    icon: <Database className="h-6 w-6" />,
-    skills: ["SQL", "NoSQL databases", "Node.js", "Express.js", "FastAPI", "GraphQL", "Firebase", "MongoDB", "MySQL", "PostgreSQL"]
+    title: "Agentic AI",
+    icon: <Wrench className="h-6 w-6" />,
+    skills: ["LangChain", "LangGraph", "Stateful Workflows", "Agent Orchestration", "Multi-Step Agents", "Tool Integration"]
   },
   {
     title: "Programming Languages",
     icon: <Code2 className="h-6 w-6" />,
-    skills: ["JavaScript", "TypeScript", "Dart", "Python", "Java"]
+    skills: ["Python", "SQL", "JavaScript", "Java"]
   },
   {
-    title: "Databases",
-    icon: <Wrench className="h-6 w-6" />,
-    skills: ["Firestore", "Supabase", "MongoDB", "MySQL"]
+    title: "Backend & Data",
+    icon: <Database className="h-6 w-6" />,
+    skills: ["FastAPI", "REST APIs", "PostgreSQL", "Firebase", "Data Modeling", "Async Processing"]
   },
   {
-    title: "Developer Tools",
-    icon: <Wrench className="h-6 w-6" />,
-    skills: ["Android Studio", "Git", "GitHub", "Flutter DevTools", "Vercel", "Jupyter Notebook", "Figma"]
-  },
-  {
-    title: "Cloud",
-    icon: <Palette className="h-6 w-6" />,
-    skills: ["AWS IAM", "AWS EC2", "AWS DynamoDB", "AWS RDS", "AWS S3"]
+    title: "Cloud & DevOps",
+    icon: <Layout className="h-6 w-6" />,
+    skills: ["AWS", "EC2", "ECS", "S3", "ECR", "Route 53", "Secrets Manager", "CodePipeline", "CodeBuild", "CloudWatch", "Docker"]
   }
 ];
 

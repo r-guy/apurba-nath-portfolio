@@ -1,72 +1,26 @@
 import { useState } from 'react';
-import emailjs from '@emailjs/browser';
 import { Card, CardContent } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Button } from '@/components/ui/button';
-import { useToast } from '@/components/ui/use-toast';
 import { Phone, Mail, MapPin, Send } from 'lucide-react';
 
 const ContactSection = () => {
-  const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID;
-  const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
-  const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
-  const toName = import.meta.env.VITE_TO_NAME;
-  const phone = import.meta.env.VITE_PHONE_NUMBER;
-
-  const { toast } = useToast();
   const [formData, setFormData] = useState({
     name: '',
     email: '',
     message: ''
   });
-  const [isSubmitting, setIsSubmitting] = useState(false);
-
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     const { name, value } = e.target;
     setFormData(prev => ({ ...prev, [name]: value }));
   };
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    setIsSubmitting(true);
-
-    const templateParams = {
-      from_name: formData.name,
-      to_name: toName,
-      email: formData.email,
-      message: formData.message,
-    };
-
-    console.log(formData.email);
-    console.log(formData.name);
-    
-    await emailjs
-    .send(serviceId, templateId, templateParams, {
-      publicKey: publicKey,
-    })
-    .then(
-      (response) => {
-        console.log('SUCCESS!', response.status, response.text);
-        toast({
-          title: "Message sent!",
-          description: "Thank you for your message. I'll get back to you soon.",
-        });
-        setFormData({
-          name: '',
-          email: '',
-          message: ''
-        });
-      },
-      (err) => {
-        console.log('FAILED...', err);
-        toast({
-          title: "Something went wrong!",
-          description: err,
-        });
-      },
-    );
-    setIsSubmitting(false);
+    const subject = encodeURIComponent(`Portfolio message from ${formData.name}`);
+    const body = encodeURIComponent(`${formData.message}\n\nFrom: ${formData.name}\nEmail: ${formData.email}`);
+    window.location.href = `mailto:apurba64880@gmail.com?subject=${subject}&body=${body}`;
   };
 
   return (
@@ -100,8 +54,8 @@ const ContactSection = () => {
                 <Phone className="h-6 w-6 text-primary" />
               </div>
               <h3 className="text-lg font-medium mb-2">Phone</h3>
-              <a href={`tel:+91 8690585483${phone}`} className="text-accent hover:underline">
-                +91 8690585483{phone}
+              <a href="tel:+918690585483" className="text-accent hover:underline">
+                +91 8690585483
               </a>
             </CardContent>
           </Card>
@@ -113,7 +67,7 @@ const ContactSection = () => {
               </div>
               <h3 className="text-lg font-medium mb-2">Location</h3>
               <p className="text-muted-foreground">
-                Indiranagar, Bengaluru, Karnataka
+                Bengaluru, Karnataka
               </p>
             </CardContent>
           </Card>
@@ -160,8 +114,8 @@ const ContactSection = () => {
                   required
                 />
               </div>
-              <Button type="submit" className="w-full" disabled={isSubmitting}>
-                {isSubmitting ? 'Sending...' : 'Send Message'}
+              <Button type="submit" className="w-full">
+                Open Email App
                 <Send className="h-4 w-4 ml-2" />
               </Button>
             </form>

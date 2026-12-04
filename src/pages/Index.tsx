@@ -16,7 +16,7 @@ import { animateOnScroll } from '@/utils/animateOnScroll';
 const Index = () => {
   useEffect(() => {
     const cleanup = animateOnScroll();
-    document.title = "Apurba Nath | Portfolio";
+    document.title = "Apurba Nath | Founding AI Engineer";
     
     return () => {
       cleanup();

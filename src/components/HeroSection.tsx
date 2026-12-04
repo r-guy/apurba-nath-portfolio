@@ -18,13 +18,12 @@ const HeroSection = () => {
                 Apurba Nath
               </h1>
               <h2 className="text-2xl md:text-4xl font-semibold text-muted-foreground">
-                Software Developer Engineer <span className="gradient-text">(Frontend)</span>
+                Founding AI Engineer <span className="gradient-text">& Backend Developer</span>
               </h2>
             </div>
             
             <p className="text-lg text-muted-foreground max-w-2xl">
-              I'm a software engineer specializing in building exceptional digital experiences.
-              Currently, I'm focused on building an accessible, 3D home designing product at <span className="font-medium text-foreground">Superbolt Technologies</span>.
+              I build LLM-powered applications and agentic systems, from reliable Python APIs and RAG workflows to production cloud deployments. Currently building GenAI and backend systems at <span className="font-medium text-foreground">Inkpen Labs</span>.
             </p>
             
             <div className="flex flex-wrap gap-4">
