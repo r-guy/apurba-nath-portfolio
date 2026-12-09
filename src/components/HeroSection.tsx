@@ -39,7 +39,7 @@ const HeroSection = () => {
             
             <div className="flex items-center space-x-5 pt-2">
               <a 
-                href="https://github.com/apurba-nath-cpu" 
+                href="https://github.com/r-guy" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 aria-label="GitHub"
@@ -65,18 +65,18 @@ const HeroSection = () => {
               </a>
             </div>
           </div>
-          <div className="flex-1 flex justify-center max-w-md animate-fade-in-left [perspective:1000px]">
-            <div className="p-[2px] rounded-full bg-gradient-to-r from-orange-500 via-pink-500 to-fuchsia-600 animate-gradient-x transition-all duration-700 [transform-style:preserve-3d] group hover:[transform:rotateY(180deg)] bg-zinc-900">
-  <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden">
-    <img
-      src="/images/my_ghibli_pic_at_searshore.png"
-      alt="Apurba Nath"
-      className="w-full h-full object-cover object-top transition-transform duration-700 [backface-visibility:hidden]"
-    />
-  </div>
-</div>
-
-
+          <div className="flex-1 flex justify-center max-w-md animate-fade-in-left">
+            <div className="relative h-64 w-64 group [perspective:1000px] md:h-80 md:w-80">
+              <div className="pointer-events-none absolute inset-0 rounded-full bg-gradient-to-r from-orange-500 via-pink-500 to-fuchsia-600 p-[2px] animate-gradient-x transition-transform duration-700 [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)]">
+                <div className="relative h-full w-full overflow-hidden rounded-full">
+                  <img
+                    src="/images/my_ghibli_pic_at_searshore.png"
+                    alt="Apurba Nath"
+                    className="h-full w-full object-cover object-top [backface-visibility:hidden]"
+                  />
+                </div>
+              </div>
+            </div>
           </div>
         </div>
         <div className="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
