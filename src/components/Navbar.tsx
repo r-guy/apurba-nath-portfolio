@@ -71,7 +71,7 @@ const Navbar = () => {
 
           <div className="hidden md:flex items-center space-x-4">
             <a 
-              href="https://github.com/apurba-nath-cpu" 
+              href="https://github.com/r-guy"
               target="_blank" 
               rel="noopener noreferrer"
               aria-label="GitHub"
@@ -137,7 +137,7 @@ const Navbar = () => {
                   </div>
                   <div className="mt-auto py-6 flex space-x-6">
                     <a 
-                      href="https://github.com/apurba-nath-cpu" 
+                      href="https://github.com/r-guy"
                       target="_blank" 
                       rel="noopener noreferrer"
                       aria-label="GitHub"

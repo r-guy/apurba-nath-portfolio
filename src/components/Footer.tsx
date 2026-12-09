@@ -19,7 +19,7 @@ const Footer = () => {
           <div className="flex flex-wrap gap-6 justify-center">
             <Button asChild variant="ghost" size="icon" className="text-gray-400 hover:text-white">
               <a 
-                href="https://github.com/apurba-nath-cpu" 
+                href="https://github.com/r-guy"
                 target="_blank" 
                 rel="noopener noreferrer"
                 aria-label="GitHub"

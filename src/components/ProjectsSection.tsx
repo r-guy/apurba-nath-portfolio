@@ -93,7 +93,7 @@ const ProjectsSection = () => {
         <div className="text-center mt-12">
           <Button asChild variant="outline">
             <a 
-              href="https://github.com/apurba-nath-cpu" 
+              href="https://github.com/r-guy"
               target="_blank" 
               rel="noopener noreferrer"
               className="flex items-center"
