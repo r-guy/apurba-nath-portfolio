@@ -31,7 +31,7 @@ const HeroSection = () => {
                 <a href="#contact">Get In Touch</a>
               </Button>
               <Button variant="outline" size="lg" asChild>
-                <a href="https://tinyurl.com/apurba-sde-resume" target="_blank" rel="noopener noreferrer">
+                <a href="https://drive.google.com/drive/folders/1tIUcNoGh80iIMRqtwtbI3ylg2C5xTbTO" target="_blank" rel="noopener noreferrer">
                   View Resume
                 </a>
               </Button>
